@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>function</h3>
+    <script>
+    function greet(name){
+        console.log("hello,"+ name + "!");
+    }
+    greet("student");
+    </script>
+
+    <h3>string methods to upperCase</h3>
+    <script>
+        let text = "javascript";
+        document.write(text.toUpperCase());
+        document.write(text.toLowerCase());
+</script>
+
+<h3>String - Trim method</h3>
+    <script>
+        var s1 = "javascript  is case sensitive   ";
+        var s2= s1.trim();
+        document.write();
+        document.write(s2);
+</script>
+
+<h3>Math method</h3>
+    <script>
+        document.write(Math.PI + "<br>");
+        document.write(Math.max(1,2,3)+"<br>");
+        document.write(Math.random());
+</script>
+
+<h3>Date method</h3>
+    <script>
+        var date= new Date();
+    document.writeln("Current Year: " + date.getFullYear() + "<br>");
+    document.writeln("Current Month: " + (date.getMonth() + 1) + "<br>");
+    document.writeln("Current Day: " + date.getDate() + "<br>");
+    document.writeln("Current Seconds: " + date.getSeconds() + "<br>");
+</script>
+
+<h3>Array method - push</h3>
+    <script>
+        let arr=[1,2,3];
+        arr.push(4);
+        document.write(arr +"<br>");
+        arr.pop();
+        document.write(arr + "<br>");
+</script>
+
+<h3>Array method - map</h3>
+    <script>
+        let nums=[1,2,3];
+        let squares= nums.map(num=> num * num);
+        document.write(squares);
+</script>
+
+<h3>Pure function</h3>
+    <script>
+        function income(salary){
+            document.write(salary*2);
+        }
+        income(2000);
+        </script>
+
+ <h3>Impure function</h3>
+    <script>
+        let increment=2500;
+        function income(salary){
+            document.write(salary*2+increment);
+        }
+        income(20000);
+        </script>
+
+<h3> First Class function</h3>
+    <script>
+       const hello = function(name){
+       document.write("hello" + name);
+       };
+       hello("Student")
+        </script>
+
+
+
+</body>
+</html>

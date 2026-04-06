@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h3>CRUD Operation - Update</h3>
+    <script>
+        // 1. Create the object
+        const cart = {
+            item: "Laptop",
+            price: 50000,
+            quantity: 1
+        };
+
+        // 2. Update the property
+        cart.quantity = 2;
+        
+        // 3. Display the result
+        // We use + to join the strings and the object properties
+        document.write(cart.item + " quantity updated to: " + cart.quantity + " and the price is " + cart.price);
+    </script>
+
+    <hr>
+
+    <h3>CRUD Operation - Delete</h3>
+    <script>
+        // Note: I named this 'cart2' because 'cart' was already used above.
+        const cart2 = {
+            item: "Laptop",
+            price: 50000,
+            quantity: 1,
+            color: "black" // Added the missing comma here
+        };
+
+        // 1. Delete the property
+        delete cart2.color;
+        
+        // 2. Display the result
+        document.write("Item: " + cart2.item + "<br>");
+        document.write("Price: " + cart2.price + "<br>");
+        document.write("Color: " + cart2.color); // This will show 'undefined' because it's deleted
+    </script>
+
+
+ <h3>Use of Object Methods</h3>
+<script>
+    const cart3 = {
+        item: "Laptop",
+        price: 50000,
+        quantity: 1
+    };
+
+    document.write("<b>Keys:</b> " + Object.keys(cart3) + "<br>");//to display only the keys(property names) we use this method
+
+   
+    document.write("<b>Values:</b> " + Object.values(cart3) + "<br>");//''''''''''''the property we use this method
+
+  
+    document.write("<b>Entries:</b> " + Object.entries(cart3));//'''''''''''''''''both key-values together we use this method'
+</script>
+
+<h3>short-hand property</h3>
+<script>
+    let name="rahul";
+    let age=45;
+    
+    const person={ name,age};
+    console.log(person);
+    document.write(JSON.stringify(person));//to make this convert into a string(it want to accept the json format)
+</script>
+
+<h3>computed property</h3>
+<script>
+    const keyName= "email";
+
+    const user= {
+     [keyName]:"rahu@gmail.com"
+    };
+
+    console.log(user.email);
+    document.write(JSON.stringify(user.email));
+    </script>
+
+<h3>Array-Javascript</h3>
+<script>
+    let boxy=["red","blue","green",89];
+    for(i=0;i<box.length;i++){
+        document.write(boxy[i]+"<br/>");
+    }
+</script>
+
+    <h3>Array-Javascript</h3>
+<script>
+    let boxy=["red","blue","green",89];
+    {
+        unshift(80)
+    }
+</script>
+
+
+   
+</body>
+</html>

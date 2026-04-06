@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h3>Array-Javascript: Loop</h3>
+<script>
+    let box1 = ["red", "blue", "green", 89];
+
+    for(let i = 0; i < box1.length; i++){
+        document.write(box1[i] + "<br/>");
+    }
+</script>
+
+<h3>includes</h3>
+<script>
+    let box2 = ["red", "blue", "green", 89];
+    // Must use box2 here
+    console.log(box2.includes("red")); 
+</script>
+
+<h3>length</h3>
+<script>
+    let boxy = ["red", "blue", "green", 89];
+    console.log(boxy.length); 
+</script>
+
+<h3>typeof</h3>
+<script>
+    let box4 = ["red", "blue", "green", 89];
+    console.log(typeof box4); // Will print "object"
+    console.log(Array.isArray(box4)); // Will print "true"
+</script>
+
+    
+</body>
+</html>

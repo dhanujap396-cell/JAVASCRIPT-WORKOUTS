@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>JS Objects</h1>
+
+    <Script>
+        const user = { // Creating a Object Using Literal
+            name: "khan",
+            role: "Developer"
+        };
+
+        console.log("Name: " + user.name);
+        document.writeln("Use Details: " + user.name, user.role)
+
+        const student = {
+            sid: 1,
+            Name: "Khan",
+            class: "MCA",
+            sem: 3,
+            dob: "25/12/2001",
+        }
+        document.writeln("<h2>Student Details</h2>")
+        document.writeln("Student Id:", student.sid,"<br>")
+        document.writeln("Student Name:", student.Name,"<br>")
+        document.writeln("Student Class:", student.class,"<br>")
+        document.writeln("Student Sem:", student.sem,"<br>")
+        document.writeln("Student DOB:", student.dob,"<br>")
+
+        const users = new Object();
+        users.name = "Amol"
+        document.writeln("<h2>Object Using New Keyword</h2>")
+        document.writeln(users["name"])
+
+        document.writeln("<h2>Objects Using Function Constructor</h2>")
+        function Person(uname, age){
+            this.uname = uname;
+            this.age = age;
+        }
+        p = new Person("Affan", 25);
+        document.writeln("Name is: ", p.uname,"<br>");
+        document.writeln("Age is: ", p.age);
+        
+
+        document.writeln("<h2>Nested Objects</h2>")
+        const employee ={
+            eName : "Afnan",
+            address : {
+                State : {
+                    city: "Dharwad",
+                    pin:580001
+                }
+            }
+        }
+
+        document.writeln("City is: ", employee.address.State.city)
+        document.writeln("City is: ", employee.address.State.pin)
+        // document.writeln(employee)
+
+
+        document.writeln("<h2>Bracket Notation</h2>")
+        const college ={
+            dept: "BCA",
+            staff: 10,
+            "sal bonus" : 25000
+        }
+        document.writeln("Departement is: ", college["dept"], "<br>")
+        document.writeln("Total Number of Staff is: ", college["staff"], "<br>")
+        document.writeln("Total Salary of Staff is: ", college["sal bonus"])
+    </script>
+
+        <h3>crud operation -Add</h3>
+        <script>
+            const cart={
+                item:"laptop",
+                price:50000,
+                quantity:1
+            }
+            cart.color="black"
+            document.write(`cart item is ${cart.item}and the price is ${cart.price}and the color is ${cart.color}`)
+            document.write("<br>");
+            console.log(cart);
+        </SCRipt>
+
+<script>
+    const cart = {
+        item: "laptop",
+        price: 50000,
+        quantity: 1
+    };
+
+    // Updating the quantity
+    cart.quantity = 2; 
+    
+    // Adding a new property (Color wasn't in your original object)
+    cart.color = "Silver";
+
+    document.write(
+        cart.item + " - Price: " + cart.price + " - Quantity: " + cart.quantity
+    );
+
+<script>
+    const cart = {
+        item: "laptop",
+        price: 50000,
+        quantity: 1,
+        color: "black" // Added missing comma here
+    };
+
+    // Deleting the color property
+    delete cart.color;
+    
+    document.write("Item: " + cart.item + "<br>");
+    document.write("Color: " + cart.color); // This will display 'undefined'
+</script>
+
+</body>
+
+</html>

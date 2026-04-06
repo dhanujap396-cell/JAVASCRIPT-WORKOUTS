@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let user_register=false;
+        if(user_register==true){
+            console.log("please log in");
+        }
+        else{
+            console.log("please create account");
+        }
+    </script>
+    
+    <script>
+        pay="UPI";
+
+        switch(pay){
+            case "wallet":
+                document.write("selected1:"+ pay);
+                break;
+                case "UPI":
+                document.write("selected2:"+ pay);
+                break;
+                case "credit card":
+                document.write("selected3:"+ pay);
+                break;
+                default:document.write("error");
+
+        }
+
+    </script>
+    <script>
+        let price=0;
+        const lost="incorrect answer!!\n--Better luck Next Time";
+        console.log("!!welcome to KBC!!");
+        
+        for(let i=1;i<4;i++){
+            let ans="";
+        
+            switch(i){
+                case 1:
+                ans=prompt("what does not grow on atree?\n[a:money,b:fame]");
+                if(ans==='a'){
+                    price+=1000*i;
+                    document.write("correct answer!your prize money is:$" + price);
+
+                }else{
+                    document.write(lost);
+                    break;
+                }
+
+                case 2:
+                    ans=prompt("which city is known as the pink city?\n [a:Bangalore, b:jaipur]:");
+                    if (ans==='b'){
+                        price+=1000*i;
+                        document.write("correct answer! your prize money is: $" + price);
+                    }else{
+                        document.write(lost);
+                        break;
+                    }
+                    break;
+
+                    case 3:
+                         ans=prompt("how many states are there in india?\n [a:28, b:60]:");
+                    if (ans==='a'){
+                        price+=1000*i;
+                        document.write("correct answer! your prize money is: $" + price);
+                    }else{
+                        document.write(lost);
+                        break;
+                    }
+                    break;
+
+                    default:
+                        document.write("something went wrong!");
+                        break;
+        
+            }
+            if(ans!=='a'&& i === 1||ans!=='c'&& i==2 || ans!=='a' && i===3){
+                break;
+            }
+        }
+    </script>
+
+
+    
+
+
+
+
+        
+</body>
+</html>

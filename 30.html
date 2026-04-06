@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Simulation of a car </title>
+</head>
+<body style="background-image:url(back2.jpg) ;background-repeat: no-repeat ; background-size:cover;">
+    <h1 style="color:white;"><center> PLEASE USE THE NAVIGATIONS BUTTONS TO MOVE THE CAR</center></h1>
+
+    <form>
+    <center>
+        <input type="button" value="start" onclick="start()"/>
+        <input type="button" value="stop" onclick="stop()"/>
+        <input type="button" value="reverse" onclick="reverse()"/>
+        <input type="button" value="restart" onclick="init()"/>
+    
+    </center>
+    <br><br><br><br><br><br>
+    <img id="myimg" src="maincar.png"/>
+
+    </form>
+
+    <script>
+    var animation;
+    function init(){
+    img = document.getElementById("myimg");
+    img.style.position = 'absolute';
+    img.style.left = '0px';
+    img.style.bottom = '50px';   
+    img.style.top='100px';
+}
+    window.onload=init;
+    function start(){
+        img.style.left=parseInt(img.style.left)+10+'px';
+        animation=setTimeout(start,50);
+    }
+    function stop(){
+        clearTimeout(animation);
+        clearTimeout(animation); 
+    }
+    function reverse(){
+        img.style.left=parseInt(img.style.left) + -10 + 'px';
+        animation= setTimeout(reverse,50);
+    }
+    </script>
+
+</body>
+    
+</html>
